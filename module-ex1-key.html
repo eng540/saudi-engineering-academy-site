@@ -1,0 +1,265 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>الحزمة EX1: مفتاح التصحيح | الأكاديمية السعودية للهندسة والإنشاءات</title>
+<style>
+:root{--navy:#10294a;--ink:#1d2733;--bg:#f6f7f9;--card:#fff;--line:#dde2e9;--accent:#c9731a;--muted:#5b6673}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:17px}
+header{background:var(--navy);color:#fff;padding:14px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header a.brand{color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem}
+header .en{font-size:.8rem;opacity:.75;direction:ltr}
+nav.top{display:flex;gap:6px;flex-wrap:wrap;margin-inline-start:auto}
+nav.top a{color:#dfe8f5;text-decoration:none;padding:4px 10px;border-radius:6px;font-size:.9rem}
+nav.top a:hover,nav.top a.on{background:rgba(255,255,255,.14);color:#fff}
+main{max-width:920px;margin:0 auto;padding:22px 16px 60px}
+.banner{background:#fff4e5;border:1px solid #f0c78a;color:#6b3e07;border-radius:10px;padding:10px 14px;font-size:.92rem;margin-bottom:18px}
+h1{color:var(--navy);font-size:1.7rem;line-height:1.5}h2{color:var(--navy);margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}h3{color:#27456f}
+.tw{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;background:var(--card);font-size:.93rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}th{background:#eaf0f8}
+table.rd td:nth-child(2){min-width:220px;overflow-wrap:anywhere}table.src td:nth-child(2){min-width:170px}table.src td:nth-child(4),table.src td:nth-child(5){min-width:230px;overflow-wrap:anywhere}
+code{background:#eef1f5;padding:1px 5px;border-radius:4px;direction:ltr;unicode-bidi:embed;font-size:.88em}
+pre{background:#14202e;color:#e8eef5;padding:14px;border-radius:10px;overflow-x:auto;font-size:.82rem;line-height:1.5;text-align:left}
+span.rv{background:#fff1c2;border-radius:4px;padding:0 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}bdi.lt{display:inline-block;direction:ltr;unicode-bidi:isolate;text-align:left;max-width:100%}pre code{background:none;color:inherit;padding:0}code.k{display:inline-block;max-width:100%;direction:ltr;unicode-bidi:isolate;text-align:left;white-space:normal;overflow-wrap:break-word}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:var(--accent)}.card b{color:var(--navy)}.card span{display:block;color:var(--muted);font-size:.85rem}
+.pn{display:flex;flex-direction:column;gap:8px;margin-top:28px;padding-top:14px;border-top:2px solid var(--line)}.pn a{display:block;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--navy)}.pn .tn{color:var(--muted);font-size:.85rem}#q{width:100%;padding:10px 12px;font-size:1rem;border:1px solid var(--line);border-radius:10px;margin:8px 0 4px}table.ins td:first-child{white-space:nowrap}table.ins td:nth-child(2){min-width:9em}table.ins td:nth-child(3){min-width:16em}@media (max-width:600px){table.ins,table.ins tbody,table.ins tr,table.ins td{display:block;width:100%}table.ins thead{display:none}table.ins tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 4px;background:var(--card)}table.ins td{border:0;padding:3px 8px;min-width:0!important;white-space:normal!important}table.ins td:first-child{padding-bottom:0}table.ins td:nth-child(2){font-weight:700}}.badge{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:99px;background:#e9edf3;color:#334}
+.b-draft{background:#ffe9c9;color:#7a4300}.b-ok{background:#d9f2e0;color:#14532d}.b-un{background:#fde0e0;color:#7f1d1d}
+input{width:100%;font:inherit;padding:2px 4px;border:1px solid var(--line);border-radius:6px;direction:ltr}
+label.f{display:flex;flex-direction:column;gap:2px;min-width:9em;flex:1 1 9em}label.f span{font-size:.8rem;color:var(--muted);line-height:1.4}.fg{display:flex;flex-wrap:wrap;gap:10px}.out{margin-top:8px;font-weight:700;color:var(--navy)}.out.err{color:#9b1c1c}.warn{background:#fff4e5;border:1px solid #f0c78a;border-radius:10px;padding:10px 14px;font-size:.92rem;margin:10px 0}select{font:inherit;padding:3px;border:1px solid var(--line);border-radius:6px;max-width:100%}
+@media (max-width:600px){table.ft,table.ft tbody,table.ft tr,table.ft td{display:block;width:100%}table.ft thead{display:none}table.ft tr{padding:4px 2px}table.ft td{border:0;padding:3px 8px;min-width:0!important;white-space:normal!important}table.ft td::before{content:attr(data-l) ': ';font-weight:700;color:var(--muted)}}
+@media (max-width:600px){table[data-mc],table[data-mc] tbody,table[data-mc] tr,table[data-mc] td{display:block;width:100%}table[data-mc] thead{display:none}table[data-mc] tr{padding:6px 2px;border-bottom:1px solid var(--line)}table[data-mc] td{border:0;padding:3px 8px;min-width:0!important;white-space:normal!important;overflow-wrap:anywhere}table[data-mc] td::before{content:attr(data-l) ': ';font-weight:700;color:var(--muted)}}
+td.nw{white-space:nowrap}table td:nth-child(2){min-width:12em}footer{text-align:center;color:var(--muted);font-size:.82rem;padding:24px}
+@media (max-width:600px){.calc table,.calc tbody,.calc tr,.calc th,.calc td{display:block;width:100%}.calc th{border-bottom:0}label.f{flex:1 1 100%}body{font-size:16px}nav.top{margin-inline-start:0}}
+@media print{h2{break-after:avoid}main{max-width:none}table{table-layout:fixed;width:100%;font-size:.82rem}th,td{min-width:0!important;padding:5px 6px;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-x:visible}table.src th:first-child,table.src td:first-child{width:4.5em;white-space:nowrap}table.src tr{break-inside:avoid}}
+</style></head><body><header><a class="brand" href="index.html">الأكاديمية السعودية للهندسة والإنشاءات<div class="en">Saudi Engineering Academy</div></a>
+<nav class="top"><a href="lessons.html">الدروس</a><a href="docs.html">الوثائق</a><a href="sources.html">سجل المصادر</a><a href="calc.html">الحاسبة</a><a href="status.html">الحالة</a></nav></header><main>
+<div class='warn'>مسودة تعليمية بمدخلات مفترضة أو مخترعة. الأبعاد غير صالحة للبناء، والنتائج ليست مرجع تصميم أو تنفيذ، والتحقق الآلي المحدود الموصوف في الصفحة ليس مراجعة هندسية ولا اعتمادا مهنيا.</div>
+<style>main li code,main p code,main td code{display:inline-block;max-width:100%;direction:ltr;unicode-bidi:isolate;text-align:left;white-space:normal;overflow-wrap:anywhere}</style><style>figure.fg1{margin:16px 0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}figure.fg1 img{width:100%;max-width:520px;height:auto;display:block;margin:0 auto}figure.fg1 figcaption{font-size:.9rem;color:var(--muted);line-height:1.7;margin-top:6px}main li,main td{overflow-wrap:anywhere}main code{overflow-wrap:anywhere}</style><h1>الحزمة <bdi class="lt" dir="ltr">EX1</bdi>: مفتاح التصحيح</h1>
+<ul><li>مسودة أولى خاصة. المدخلات مخترعة والنتائج حساب خام وليست كميات مشروع. التقسيم والواجهات المشدودة قواعد التمرين وحده، والخطاف والتراكب قيم معطاة وليست من كود. المجموعة ليست تصميما إنشائيا ولا إثبات سلامة.</li><li>طريقة الفحص: حُسبت الأرقام يدويا ثم أُعيد حسابها بحساب عشري، وأُجري تحقق آلي محدود للحسابات واتساق النص فقط. هذا ليس مراجعة هندسية.</li><li>الأحجام والمساحات إلى 4 منازل عند العرض، والأطوال إلى منزلتين. كتلة المتر لا تُقرَّب قبل الضرب (ست منازل للعرض فقط). الوزن الكلي من الأوزان غير المقرَّبة.</li></ul>
+<h2>1. البند 1: قراءة الأوراق</h2>
+<pre dir="ltr"><code>top of F: -1.40 + 0.40 = -1.00 m
+H of C (K2):
+  3.35 - (-1.00) = 4.35 m
+depth BX: 3.35 - 2.80 = 0.55 m
+depth BY: 3.35 - 2.90 = 0.45 m
+BX pieces (K3):
+  4.00 - 0.30 = 3.70 m
+  3.60 - 0.30 = 3.30 m
+BY pieces (K3):
+  4.20 - 0.40 = 3.80 m
+  3.80 - 0.40 = 3.40 m
+pieces: 3 lines x 2 = 6 BX
+        3 lines x 2 = 6 BY
+slab (X-2): 7.90 x 8.40 m</code></pre>
+<h2>2. البند 2: الخرسانة</h2>
+<pre dir="ltr"><code>F (one):  1.30 x 1.30 x 0.40
+          = 0.6760 m3
+F (9):    6.0840 m3
+C (one):  0.30 x 0.40 x 4.35
+          = 0.5220 m3
+C (9):    4.6980 m3
+BX (6):   0.25 x 0.55 x 3
+          x (3.70 + 3.30)
+          = 2.8875 m3
+BY (6):   0.25 x 0.45 x 3
+          x (3.80 + 3.40)
+          = 2.4300 m3
+S:        7.90 x 8.40 x 0.15
+          = 9.9540 m3
+total:    6.0840 + 4.6980
+          + 2.8875 + 2.4300
+          + 9.9540
+          = 26.0535 m3</code></pre>
+<h2>3. البند 2 (تابع): الخرسانة بالقطع الأفقية</h2>
+<pre dir="ltr"><code>-1.40 to -1.00: F only
+  = 6.0840 m3
+-1.00 to +2.80: C only
+  9 x 0.12 x 3.80 = 4.1040 m3
++2.80 to +2.90: C and BX
+  9 x 0.12 x 0.10 = 0.1080
+  BX strip:
+  0.25 x 21.00 x 0.10 = 0.5250
+  = 0.6330 m3
++2.90 to +3.35: C, BX, BY
+  9 x 0.12 x 0.45 = 0.4860
+  BX: 0.25 x 21.00 x 0.45
+  = 2.3625
+  BY: 0.25 x 21.60 x 0.45
+  = 2.4300
+  = 5.2785 m3
++3.35 to +3.50: S only
+  = 9.9540 m3
+sum: 6.0840 + 4.1040 + 0.6330
+     + 5.2785 + 9.9540
+     = 26.0535 m3</code></pre>
+<p>يطابق البند 2. اتفاق الطريقتين يقول إن العناصر لا تتداخل ولا تترك فراغا بحسب قواعد K، ولا يقول إن القواعد نفسها صحيحة هندسيا. (طول BX الكلي 3 × <bdi class="lt" dir="ltr">7.00</bdi> = <bdi class="lt" dir="ltr">21.00</bdi> م، وطول BY الكلي 3 × <bdi class="lt" dir="ltr">7.20</bdi> = <bdi class="lt" dir="ltr">21.60</bdi> م.)</p>
+<h2>4. البند 3: الشدة (مع الواجهات المخصومة)</h2>
+<pre dir="ltr"><code>F (one): 4 x 1.30 x 0.40
+         = 2.08 m2
+F (9):   18.72 m2
+C (one): 4 sides
+         2 x (0.30+0.40) x 4.35
+         = 6.09
+         patches:
+         0.25 x 0.55 = 0.1375
+         0.25 x 0.45 = 0.1125
+corner (1A, 3A, 1C, 3C):
+  1 BX end + 1 BY end
+  6.09 - 0.1375 - 0.1125
+  = 5.84 m2
+edge on axis 2 (2A, 2C):
+  2 BX ends + 1 BY end
+  6.09 - 2 x 0.1375 - 0.1125
+  = 5.7025 m2
+edge on line B (1B, 3B):
+  1 BX end + 2 BY ends
+  6.09 - 0.1375 - 2 x 0.1125
+  = 5.7275 m2
+center (2B):
+  6.09 - 0.275 - 0.225
+  = 5.59 m2
+C (9): 4 x 5.84 + 2 x 5.7025
+       + 2 x 5.7275 + 5.59
+       = 51.81 m2
+BX (one 3.70):
+  0.25 x 3.70 + 2 x 0.55 x 3.70
+  = 4.995 m2
+BX (one 3.30):
+  0.25 x 3.30 + 2 x 0.55 x 3.30
+  = 4.455 m2
+BX (6): 3 x (4.995 + 4.455)
+        = 28.35 m2
+BY (one 3.80):
+  0.25 x 3.80 + 2 x 0.45 x 3.80
+  = 4.37 m2
+BY (one 3.40):
+  0.25 x 3.40 + 2 x 0.45 x 3.40
+  = 3.91 m2
+BY (6): 3 x (4.37 + 3.91)
+        = 24.84 m2
+S soffit: 7.90 x 8.40 = 66.36
+  beam tops:
+  0.25 x 21.00 = 5.25
+  0.25 x 21.60 = 5.40
+  9 heads 9 x 0.12 = 1.08
+  66.36 - 5.25 - 5.40 - 1.08
+  = 54.63 m2
+S edges: 2 x (7.90+8.40) x 0.15
+  = 4.89 m2
+S total: 59.52 m2
+all:  18.72 + 51.81 + 28.35
+      + 24.84 + 59.52
+      = 183.24 m2</code></pre>
+<p>الواجهات التي لا تُشدّ: قاع القاعدة، وجه القاعدة تحت العمود، رقع الكمرات على الأعمدة (مخصومة من الأعمدة)، رأس العمود تحت البلاطة (مخصوم من قاع البلاطة)، طرفا كل قطعة كمرة، وجوه الكمرات العلوية (مخصومة من قاع البلاطة).</p>
+<h2>5. البند 4: الحديد حسب العنصر</h2>
+<pre dir="ltr"><code>F mesh 12 mm (cover 0.05):
+  cut = 1.30 - 0.10 = 1.20 m
+  count: 1.20 / 0.15 = 8
+  floor 8, then +1 = 9
+  per direction 9, both 18
+  18 x 1.20 = 21.60 m
+  9 footings = 194.40 m
+C (one):
+  vertical cut: 4.35 + 0.60
+  = 4.95 m, 6 bars = 29.70 m
+  tie count: (4.35-0.06)/0.15
+  = 28.6, floor 28, +1 = 29
+  tie perimeter:
+  2 x (0.24 + 0.34) = 1.16
+  cut 1.16 + 0.20 = 1.36 m
+  ties 29 x 1.36 = 39.44 m
+C (9): 16 mm 267.30 m
+       8 mm 354.96 m</code></pre>
+<pre dir="ltr"><code>BX piece 3.70:
+  net = 3.70 - 0.06 = 3.64 m
+  bottom cut = 3.64 + 0.40
+  = 4.04 m, 3 bars = 12.12 m
+  top 2 x 3.64 = 7.28 m
+  stirrups: 3.64 / 0.20 = 18.2
+  floor 18, +1 = 19
+  perimeter: 2 x (0.19 + 0.49)
+  = 1.36, cut 1.36 + 0.20
+  = 1.56 m
+  stirrups 19 x 1.56 = 29.64 m
+BX piece 3.30:
+  net = 3.30 - 0.06 = 3.24 m
+  bottom cut = 3.24 + 0.40
+  = 3.64 m, 3 bars = 10.92 m
+  top 2 x 3.24 = 6.48 m
+  stirrups: 3.24 / 0.20 = 16.2
+  floor 16, +1 = 17
+  stirrups 17 x 1.56 = 26.52 m
+BX (6): 18 mm 3 x 23.04
+        = 69.12 m
+        12 mm 3 x 13.76
+        = 41.28 m
+        8 mm 3 x 56.16
+        = 168.48 m
+BY piece 3.80:
+  net = 3.80 - 0.06 = 3.74 m
+  bottom cut = 3.74 + 0.40
+  = 4.14 m, 3 bars = 12.42 m
+  top 2 x 3.74 = 7.48 m
+  stirrups: 3.74 / 0.20 = 18.7
+  floor 18, +1 = 19
+  perimeter: 2 x (0.19 + 0.39)
+  = 1.16, cut 1.16 + 0.20
+  = 1.36 m
+  stirrups 19 x 1.36 = 25.84 m
+BY piece 3.40:
+  net = 3.40 - 0.06 = 3.34 m
+  bottom cut = 3.34 + 0.40
+  = 3.74 m, 3 bars = 11.22 m
+  top 2 x 3.34 = 6.68 m
+  stirrups: 3.34 / 0.20 = 16.7
+  floor 16, +1 = 17
+  stirrups 17 x 1.36 = 23.12 m
+BY (6): 18 mm 3 x 23.64
+        = 70.92 m
+        12 mm 3 x 14.16
+        = 42.48 m
+        8 mm 3 x 48.96
+        = 146.88 m
+S mesh 10 mm (cover 0.02):
+  along 7.90: cut 7.86 m
+  count across 8.40:
+  8.36 / 0.15 = 55.73
+  floor 55, +1 = 56
+  56 x 7.86 = 440.16 m
+  along 8.40: cut 8.36 m
+  count across 7.90:
+  7.86 / 0.15 = 52.4
+  floor 52, +1 = 53
+  53 x 8.36 = 443.08 m
+  total = 883.24 m</code></pre>
+<h2>6. البند 4 (تابع): جدول (عنصر × قطر) والمطابقة</h2>
+<div class='tw'><table data-mc='1'><thead><tr><th>العنصر</th><th>8 مم (م)</th><th>10 مم (م)</th><th>12 مم (م)</th><th>16 مم (م)</th><th>18 مم (م)</th><th>مجموع الصف (م)</th></tr></thead><tbody><tr><td data-l='العنصر'>القواعد F</td><td data-l='8 مم (م)'>0</td><td data-l='10 مم (م)'>0</td><td data-l='12 مم (م)'><bdi class="lt" dir="ltr">194.40</bdi></td><td data-l='16 مم (م)'>0</td><td data-l='18 مم (م)'>0</td><td data-l='مجموع الصف (م)'><bdi class="lt" dir="ltr">194.40</bdi></td></tr><tr><td data-l='العنصر'>الأعمدة C</td><td data-l='8 مم (م)'><bdi class="lt" dir="ltr">354.96</bdi></td><td data-l='10 مم (م)'>0</td><td data-l='12 مم (م)'>0</td><td data-l='16 مم (م)'><bdi class="lt" dir="ltr">267.30</bdi></td><td data-l='18 مم (م)'>0</td><td data-l='مجموع الصف (م)'><bdi class="lt" dir="ltr">622.26</bdi></td></tr><tr><td data-l='العنصر'>الكمرات BX</td><td data-l='8 مم (م)'><bdi class="lt" dir="ltr">168.48</bdi></td><td data-l='10 مم (م)'>0</td><td data-l='12 مم (م)'><bdi class="lt" dir="ltr">41.28</bdi></td><td data-l='16 مم (م)'>0</td><td data-l='18 مم (م)'><bdi class="lt" dir="ltr">69.12</bdi></td><td data-l='مجموع الصف (م)'><bdi class="lt" dir="ltr">278.88</bdi></td></tr><tr><td data-l='العنصر'>الكمرات BY</td><td data-l='8 مم (م)'><bdi class="lt" dir="ltr">146.88</bdi></td><td data-l='10 مم (م)'>0</td><td data-l='12 مم (م)'><bdi class="lt" dir="ltr">42.48</bdi></td><td data-l='16 مم (م)'>0</td><td data-l='18 مم (م)'><bdi class="lt" dir="ltr">70.92</bdi></td><td data-l='مجموع الصف (م)'><bdi class="lt" dir="ltr">260.28</bdi></td></tr><tr><td data-l='العنصر'>البلاطة S</td><td data-l='8 مم (م)'>0</td><td data-l='10 مم (م)'><bdi class="lt" dir="ltr">883.24</bdi></td><td data-l='12 مم (م)'>0</td><td data-l='16 مم (م)'>0</td><td data-l='18 مم (م)'>0</td><td data-l='مجموع الصف (م)'><bdi class="lt" dir="ltr">883.24</bdi></td></tr><tr><td data-l='العنصر'><strong>مجموع العمود</strong></td><td data-l='8 مم (م)'><strong><bdi class="lt" dir="ltr">670.32</bdi></strong></td><td data-l='10 مم (م)'><strong><bdi class="lt" dir="ltr">883.24</bdi></strong></td><td data-l='12 مم (م)'><strong><bdi class="lt" dir="ltr">278.16</bdi></strong></td><td data-l='16 مم (م)'><strong><bdi class="lt" dir="ltr">267.30</bdi></strong></td><td data-l='18 مم (م)'><strong><bdi class="lt" dir="ltr">140.04</bdi></strong></td><td data-l='مجموع الصف (م)'><strong><bdi class="lt" dir="ltr">2239.06</bdi></strong></td></tr></tbody></table></div>
+<pre dir="ltr"><code>rows: 194.40 + 622.26 + 278.88
+      + 260.28 + 883.24
+      = 2239.06 m
+cols: 670.32 + 883.24 + 278.16
+      + 267.30 + 140.04
+      = 2239.06 m</code></pre>
+<p>الأوزان (كتلة المتر بست منازل للعرض فقط، والوزن غير مقرَّب قبل الجمع):</p>
+<div class='tw'><table data-mc='1'><thead><tr><th>القطر</th><th>الطول (م)</th><th>كتلة المتر (كجم/م)</th><th>الوزن (كجم)</th></tr></thead><tbody><tr><td data-l='القطر'>8 مم</td><td data-l='الطول (م)'><bdi class="lt" dir="ltr">670.32</bdi></td><td data-l='كتلة المتر (كجم/م)'><bdi class="lt" dir="ltr">0.394584</bdi></td><td data-l='الوزن (كجم)'><bdi class="lt" dir="ltr">264.4976</bdi></td></tr><tr><td data-l='القطر'>10 مم</td><td data-l='الطول (م)'><bdi class="lt" dir="ltr">883.24</bdi></td><td data-l='كتلة المتر (كجم/م)'><bdi class="lt" dir="ltr">0.616538</bdi></td><td data-l='الوزن (كجم)'><bdi class="lt" dir="ltr">544.5506</bdi></td></tr><tr><td data-l='القطر'>12 مم</td><td data-l='الطول (م)'><bdi class="lt" dir="ltr">278.16</bdi></td><td data-l='كتلة المتر (كجم/م)'><bdi class="lt" dir="ltr">0.887814</bdi></td><td data-l='الوزن (كجم)'><bdi class="lt" dir="ltr">246.9544</bdi></td></tr><tr><td data-l='القطر'>16 مم</td><td data-l='الطول (م)'><bdi class="lt" dir="ltr">267.30</bdi></td><td data-l='كتلة المتر (كجم/م)'><bdi class="lt" dir="ltr">1.578336</bdi></td><td data-l='الوزن (كجم)'><bdi class="lt" dir="ltr">421.8893</bdi></td></tr><tr><td data-l='القطر'>18 مم</td><td data-l='الطول (م)'><bdi class="lt" dir="ltr">140.04</bdi></td><td data-l='كتلة المتر (كجم/م)'><bdi class="lt" dir="ltr">1.997582</bdi></td><td data-l='الوزن (كجم)'><bdi class="lt" dir="ltr">279.7413</bdi></td></tr><tr><td data-l='القطر'>المجموع</td><td data-l='الطول (م)'><bdi class="lt" dir="ltr">2239.06</bdi></td><td data-l='كتلة المتر (كجم/م)'></td><td data-l='الوزن (كجم)'><bdi class="lt" dir="ltr">1757.6332</bdi></td></tr></tbody></table></div>
+<h2>7. البند 5: عدّ الكانات والأربطة</h2>
+<pre dir="ltr"><code>tie on C: D = 4.35
+  (4.35-0.06)/0.15 = 28.6
+  floor 28, +1 = 29
+BX 3.70: net 3.64
+  3.64/0.20 = 18.2
+  floor 18, +1 = 19
+BX 3.30: net 3.24
+  3.24/0.20 = 16.2
+  floor 16, +1 = 17
+BY 3.80: net 3.74
+  3.74/0.20 = 18.7
+  floor 18, +1 = 19
+BY 3.40: net 3.34
+  3.34/0.20 = 16.7
+  floor 16, +1 = 17</code></pre>
+<p>السبب: العدد في <bdi class="lt" dir="ltr">R2</bdi> يتبع الطول الصافي لكل قطعة على حدة. بحيرات X غير متساوية (<bdi class="lt" dir="ltr">4.00</bdi> و<bdi class="lt" dir="ltr">3.60</bdi>) فتعطي قطعتي BX طولين مختلفين (<bdi class="lt" dir="ltr">3.70</bdi> و<bdi class="lt" dir="ltr">3.30</bdi>) فيختلف العدد (19 و17)، وكذلك بحيرات Y تعطي قطعتي BY عددين (19 و17). التقريب إلى الأدنى ثم إضافة 1 يعطي أصغر عدد تغطي به الكانات الطول الصافي دون أن تتجاوز المسافة بين كانة وأختها التباعد المعطى. تعميم عدد واحد على كل القطع (كما في المستخرج ب) خطأ.</p>
+<h2>8. البند 6: المستخرجات</h2>
+<div class='tw'><table data-mc='1'><thead><tr><th>المستخرج</th><th>الحكم</th><th>السبب والقراءة الصحيحة</th></tr></thead><tbody><tr><td data-l='المستخرج'>أ</td><td data-l='الحكم'>متعارض</td><td data-l='السبب والقراءة الصحيحة'>الورقة <bdi class="lt" dir="ltr">X-2</bdi> تعرّف البلاطة من الوجه الخارجي لصف الأعمدة إلى الوجه الخارجي للمقابل: <bdi class="lt" dir="ltr">7.90</bdi> × <bdi class="lt" dir="ltr">8.40</bdi> م. مقاساته <bdi class="lt" dir="ltr">7.60</bdi> × <bdi class="lt" dir="ltr">8.00</bdi> هي مسافات مراكز المحاور الطرفية من الورقة <bdi class="lt" dir="ltr">X-1</bdi>، لا أبعاد البلاطة.</td></tr><tr><td data-l='المستخرج'>ب</td><td data-l='الحكم'>متعارض</td><td data-l='السبب والقراءة الصحيحة'>قطعتا BX على الخط الواحد مختلفتان بحسب <bdi class="lt" dir="ltr">K3</bdi>: <bdi class="lt" dir="ltr">3.70</bdi> و<bdi class="lt" dir="ltr">3.30</bdi> م، فيختلف قص السفلي والعلوي وعدد الكانات بينهما (بندا 4 و5). الصحيح: حساب كل قطعة على طولها، ومجموع الخط 3 × (<bdi class="lt" dir="ltr">3.70</bdi> + <bdi class="lt" dir="ltr">3.30</bdi>).</td></tr><tr><td data-l='المستخرج'>ج</td><td data-l='الحكم'>ناقص</td><td data-l='السبب والقراءة الصحيحة'>يذكر غطاء القواعد فقط (<bdi class="lt" dir="ltr">0.05</bdi> م). غطاء الأعمدة والكمرات <bdi class="lt" dir="ltr">0.03</bdi> م وغطاء البلاطة <bdi class="lt" dir="ltr">0.02</bdi> م في الورقة <bdi class="lt" dir="ltr">X-3</bdi>، وبدونها لا تُشتق أطوال القص ولا الأعداد (<bdi class="lt" dir="ltr">R1</bdi> و<bdi class="lt" dir="ltr">R2</bdi> و<bdi class="lt" dir="ltr">R3</bdi>). القراءة الصحيحة تُستكمل من الورقة <bdi class="lt" dir="ltr">X-3</bdi> لا من الملاحظة.</td></tr></tbody></table></div>
+<h2>ما لا يقوله هذا المفتاح</h2>
+<ul><li>لا قاعدة قياس منشورة، ولا قيم كود، ولا كمية مشروع، ولا حكم إنشائي على النظام.</li><li>توافق جدول العناصر مع جدول الأقطار وتوافق طريقتا الخرسانة يثبتان سلامة الجمع في هذا التمرين، لا صحة التقسيم ولا صحة التسليح.</li><li>مطابقة عمل المتعلم لهذا المفتاح تقويم ذاتي وليست تقييما خارجيا ولا اعتمادا ولا إثبات كفاءة على مخططات حقيقية.</li></ul><h2>حالة الدرس وتواريخ التحقق من مصادره</h2><p>هذا الدرس مسودة. لم تراجعه هندسيا أو قانونيا جهة مستقلة. التواريخ أدناه هي تاريخ التحقق المسجل لكل مصدر في سجل المصادر، وليست تاريخ نفاذ ولا إثباتا لسريان النص.</p><p>لا يذكر هذا الدرس رقم مصدر من السجل، ولذلك لا يوجد تاريخ تحقق مسجل له.</p><div class='pn'><div class='tn'>المسار: الكميات وقراءة المخططات (تدريب بمدخلات مفترضة) (133 من 134)</div><a href='module-ex1.html'>الدرس السابق: الحزمة EX1: اختبار مستقل لمسار الكميات (مسودة)</a><a href='lesson-f1.html'>الدرس التالي: الدرس F1 (التشطيبات): من جدول التشطيبات إلى كميات صافية بقواعد معلنة (مسودة)</a><a href='lessons.html'>كل الدروس</a></div><div class='pn'><div class='tn'>عند الانتهاء من المفتاح:</div><a href='learner-path.html'>العودة إلى مسار المتعلم</a></div></main><footer>Saudi Engineering Academy &middot; Draft</footer></body></html>
