@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 715" width="480" height="715" font-family="Noto Naskh Arabic, Arial, sans-serif" direction="rtl">
+<rect width="480" height="715" fill="#fff"/>
+<text x="240" y="28" text-anchor="middle" font-size="18" font-weight="bold">مقطع عرضي تخطيطي في الكمرة B (بمقياس رسم)</text>
+<text x="240" y="50" text-anchor="middle" font-size="13" fill="#a00">مثال تعليمي بمدخلات مفترضة، ليس مخططا تنفيذيا</text>
+<rect x="140" y="80" width="200" height="400" fill="#e8e8e8" stroke="#000" stroke-width="2"/>
+<rect x="167.0" y="107.0" width="146" height="346" fill="none" stroke="#c00" stroke-width="6"/>
+<text x="240.0" y="272.0" text-anchor="middle" font-size="13">خرسانة</text>
+<text x="240.0" y="310.0" text-anchor="middle" font-size="12" fill="#c00">كانة</text>
+<text x="240.0" y="326.0" text-anchor="middle" font-size="12" fill="#c00" direction="ltr">8 mm</text>
+<line x1="140" y1="66" x2="164" y2="66" stroke="#000"/><line x1="140" y1="61" x2="140" y2="71" stroke="#000"/><line x1="164" y1="61" x2="164" y2="71" stroke="#000"/>
+<text x="172" y="70" font-size="12" direction="ltr">0.03 m</text>
+<line x1="370" y1="80" x2="370" y2="480" stroke="#000"/><line x1="365" y1="80" x2="375" y2="80" stroke="#000"/><line x1="365" y1="480" x2="375" y2="480" stroke="#000"/>
+<text x="380" y="284.0" font-size="13" direction="ltr">h = 0.50 m</text>
+<line x1="140" y1="510" x2="340" y2="510" stroke="#000"/><line x1="140" y1="505" x2="140" y2="515" stroke="#000"/><line x1="340" y1="505" x2="340" y2="515" stroke="#000"/>
+<text x="240.0" y="536" text-anchor="middle" font-size="14" direction="ltr">b = 0.25 m</text>
+<text x="240" y="566" text-anchor="middle" font-size="13">الغطاء 0.03 m إلى الوجه الخارجي للكانة (القياس المعتمد)</text>
+<line x1="160" y1="592" x2="240" y2="592" stroke="#000" stroke-width="3"/><line x1="160" y1="586" x2="160" y2="598" stroke="#000"/><line x1="240" y1="586" x2="240" y2="598" stroke="#000"/>
+<text x="252" y="597" font-size="13" direction="ltr">scale bar = 0.10 m</text>
+<text x="240" y="620" text-anchor="middle" font-size="12" fill="#444" direction="ltr">scale: 1 m = 800 units (bar = 80 units)</text>
+<text x="240" y="642" text-anchor="middle" font-size="12" fill="#444">الحديد الطولي غير مرسوم، وكتلته محسوبة في M1.</text>
+<text x="240" y="660" text-anchor="middle" font-size="12" fill="#444">مكانه وعدده لا يُدرسان هنا.</text>
+<text x="240" y="678" text-anchor="middle" font-size="12" fill="#444">الخطافات غير مرسومة (مدخلة في حساب M1 فقط).</text>
+<text x="240" y="696" text-anchor="middle" font-size="12" fill="#444">سمك خط الكانة 6 وحدات، نحو 7.5 mm بدل 8 mm.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 370" width="480" height="370" font-family="Noto Naskh Arabic, Arial, sans-serif" direction="rtl">
+<rect width="480" height="370" fill="#fff"/>
+<text x="240" y="28" text-anchor="middle" font-size="18" font-weight="bold">واجهة جانبية تخطيطية للكمرة B (ليست بمقياس)</text>
+<text x="240" y="50" text-anchor="middle" font-size="13" fill="#a00">مثال تعليمي بمدخلات مفترضة، ليس مخططا تنفيذيا</text>
+<rect x="100" y="110" width="350" height="110" fill="#e8e8e8" stroke="#000" stroke-width="2"/>
+<line x1="100" y1="118" x2="100" y2="212" stroke="#c00" stroke-width="2"/>
+<line x1="128" y1="118" x2="128" y2="212" stroke="#c00" stroke-width="2"/>
+<line x1="156" y1="118" x2="156" y2="212" stroke="#c00" stroke-width="2"/>
+<line x1="184" y1="118" x2="184" y2="212" stroke="#c00" stroke-width="2"/>
+<line x1="212" y1="118" x2="212" y2="212" stroke="#c00" stroke-width="2"/>
+<line x1="440.7" y1="118" x2="440.7" y2="212" stroke="#c00" stroke-width="2"/>
+<polyline points="285,104 295,148.5 275,181.5 285,226" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="385" y="169.0" font-size="11" text-anchor="middle" fill="#444">فاصل رسم، تتكرر الكانات</text>
+<line x1="100" y1="86" x2="128" y2="86" stroke="#000"/><line x1="100" y1="81" x2="100" y2="91" stroke="#000"/><line x1="128" y1="81" x2="128" y2="91" stroke="#000"/><text x="114.0" y="78" text-anchor="middle" font-size="13" direction="ltr">0.15 m</text>
+<line x1="100" y1="250" x2="450" y2="250" stroke="#000"/><line x1="100" y1="245" x2="100" y2="255" stroke="#000"/><line x1="450" y1="245" x2="450" y2="255" stroke="#000"/><text x="275.0" y="270" text-anchor="middle" font-size="14" direction="ltr">L = 5.0 m</text>
+<line x1="86" y1="110" x2="86" y2="220" stroke="#000"/><line x1="81" y1="110" x2="91" y2="110" stroke="#000"/><line x1="81" y1="220" x2="91" y2="220" stroke="#000"/><text x="78" y="169.0" text-anchor="end" font-size="13" direction="ltr">h = 0.50 m</text>
+<text x="240" y="285" text-anchor="middle" font-size="13">الاصطلاح الأول (كانة عند البداية):</text>
+<text x="240" y="305" text-anchor="middle" font-size="13" direction="ltr">5.0 / 0.15 = 33.33 , floor + 1 = 34</text>
+<text x="240" y="328" text-anchor="middle" font-size="12" fill="#444">الاصطلاح الصحيح في مشروع حقيقي يأتي من المخطط والمواصفة.</text>
+<text x="240" y="348" text-anchor="middle" font-size="12" fill="#444">الخطوط المرسومة للتوضيح وليست عدد الكانات. الحديد الطولي والخطافات غير مرسومة.</text>
+<line x1="440.7" y1="94" x2="450" y2="94" stroke="#000"/><line x1="440.7" y1="89" x2="440.7" y2="99" stroke="#000"/><line x1="450" y1="89" x2="450" y2="99" stroke="#000"/><text x="450" y="82" text-anchor="end" font-size="12" direction="ltr">0.05 m</text>
+</svg>

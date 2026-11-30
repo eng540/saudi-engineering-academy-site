@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 270" width="340" height="270" font-family="Noto Naskh Arabic, Arial, sans-serif" direction="rtl">
+<rect width="340" height="270" fill="#fff"/>
+<text x="170" y="24" text-anchor="middle" font-size="17" font-weight="bold">واجهة جانبية تخطيطية للكمرة B</text>
+<text x="170" y="46" text-anchor="middle" font-size="14" fill="#a00">ليست بمقياس، مثال تعليمي بمدخلات مفترضة</text>
+<rect x="96" y="110" width="220" height="80" fill="#e8e8e8" stroke="#000" stroke-width="2"/>
+<line x1="96" y1="116" x2="96" y2="184" stroke="#c00" stroke-width="2"/>
+<line x1="112" y1="116" x2="112" y2="184" stroke="#c00" stroke-width="2"/>
+<line x1="128" y1="116" x2="128" y2="184" stroke="#c00" stroke-width="2"/>
+<line x1="144" y1="116" x2="144" y2="184" stroke="#c00" stroke-width="2"/>
+<line x1="308" y1="116" x2="308" y2="184" stroke="#c00" stroke-width="2"/>
+<polyline points="215,104 223,138 207,162 215,196" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="96" y1="94" x2="112" y2="94" stroke="#000"/><line x1="96" y1="89" x2="96" y2="99" stroke="#000"/><line x1="112" y1="89" x2="112" y2="99" stroke="#000"/>
+<text x="104" y="84" text-anchor="middle" font-size="15" direction="ltr">0.15 m</text>
+<line x1="308" y1="94" x2="316" y2="94" stroke="#000"/><line x1="308" y1="89" x2="308" y2="99" stroke="#000"/><line x1="316" y1="89" x2="316" y2="99" stroke="#000"/>
+<text x="318" y="72" text-anchor="end" font-size="15" direction="ltr">0.05 m</text>
+<line x1="96" y1="214" x2="316" y2="214" stroke="#000"/><line x1="96" y1="209" x2="96" y2="219" stroke="#000"/><line x1="316" y1="209" x2="316" y2="219" stroke="#000"/>
+<text x="206" y="236" text-anchor="middle" font-size="16" direction="ltr">L = 5.0 m</text>
+<line x1="84" y1="110" x2="84" y2="190" stroke="#000"/><line x1="79" y1="110" x2="89" y2="110" stroke="#000"/><line x1="79" y1="190" x2="89" y2="190" stroke="#000"/>
+<text x="74" y="155" text-anchor="end" font-size="15" direction="ltr">h = 0.50 m</text>
+<text x="170" y="260" text-anchor="middle" font-size="14" direction="ltr">5.0 / 0.15 = 33.33 , floor + 1 = 34</text>
+</svg>

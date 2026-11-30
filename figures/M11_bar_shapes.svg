@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" direction="ltr" viewBox="0 0 600 420" width="600" height="420" role="img" aria-label="Hooked bar, stirrup with hooks, lap splice (not to scale)" style="font-family:Arial,Helvetica,sans-serif;direction:ltr"><rect width="600" height="420" fill="#fff"/>
+<text x="300" y="20" font-size="14" text-anchor="middle" font-weight="bold" fill="#1d2733">NOT TO SCALE. Illustration of the exercise rules only.</text>
+<text x="20" y="48" font-size="13" font-weight="bold" fill="#10294a">A. Bar with a hook at each end</text>
+<polyline points="60,105 60,75 540,75 540,105" fill="none" stroke="#1d2733" stroke-width="3"/>
+<line x1="60" y1="125" x2="540" y2="125" stroke="#10294a" stroke-width="1.5"/><line x1="60" y1="118" x2="60" y2="132" stroke="#10294a" stroke-width="1.5"/><line x1="540" y1="118" x2="540" y2="132" stroke="#10294a" stroke-width="1.5"/>
+<text x="300" y="143" font-size="12" text-anchor="middle" fill="#1d2733">straight run, cover to cover = 4.94 m</text>
+<text x="300" y="160" font-size="12" text-anchor="middle" fill="#1d2733">cut length = 4.94 + 2 x 0.20 = 5.34 m (hook = added length, given)</text>
+<text x="20" y="195" font-size="13" font-weight="bold" fill="#10294a">B. Stirrup with a hook at each end</text>
+<rect x="60" y="210" width="130" height="60" fill="none" stroke="#1d2733" stroke-width="3"/>
+<line x1="60" y1="210" x2="82" y2="232" stroke="#b00020" stroke-width="3"/><line x1="190" y1="210" x2="168" y2="232" stroke="#b00020" stroke-width="3"/>
+<text x="230" y="232" font-size="12" fill="#1d2733">closed perimeter by rule S4 = 1.26 m</text>
+<text x="230" y="250" font-size="12" fill="#1d2733">+ 2 x 0.10 m hook = 1.46 m cut length</text>
+<text x="20" y="305" font-size="13" font-weight="bold" fill="#10294a">C. Lap splice, counted once</text>
+<line x1="60" y1="330" x2="360" y2="330" stroke="#1d2733" stroke-width="3"/><line x1="300" y1="345" x2="540" y2="345" stroke="#555" stroke-width="3"/>
+<line x1="300" y1="365" x2="360" y2="365" stroke="#b00020" stroke-width="1.5"/><line x1="300" y1="358" x2="300" y2="372" stroke="#b00020" stroke-width="1.5"/><line x1="360" y1="358" x2="360" y2="372" stroke="#b00020" stroke-width="1.5"/>
+<text x="330" y="385" font-size="12" text-anchor="middle" fill="#b00020">lap 0.50 m (given)</text>
+<text x="300" y="405" font-size="12" text-anchor="middle" fill="#1d2733">sum of piece lengths = net run + 0.50 per splice (not one end-to-end bar)</text>
+</svg>

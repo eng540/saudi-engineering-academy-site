@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 0 340 700" width="340" height="700" font-family="Noto Naskh Arabic, Arial, sans-serif" direction="rtl">
+<rect x="120" width="340" height="700" fill="#fff"/>
+<text x="290" y="26" text-anchor="middle" font-size="17" font-weight="bold">مقطع عرضي تخطيطي</text>
+<text x="290" y="48" text-anchor="middle" font-size="17" font-weight="bold">في الكمرة B (بمقياس رسم)</text>
+<text x="290" y="70" text-anchor="middle" font-size="14" fill="#a00">مثال تعليمي بمدخلات مفترضة</text>
+<rect x="140" y="100" width="200" height="400" fill="#e8e8e8" stroke="#000" stroke-width="2"/>
+<rect x="167.0" y="127.0" width="146" height="346" fill="none" stroke="#c00" stroke-width="6"/>
+<text x="240.0" y="292.0" text-anchor="middle" font-size="16">خرسانة</text>
+<text x="240.0" y="330.0" text-anchor="middle" font-size="16" fill="#c00">كانة</text>
+<text x="240.0" y="350.0" text-anchor="middle" font-size="15" fill="#c00" direction="ltr">8 mm</text>
+<line x1="140" y1="86" x2="164" y2="86" stroke="#000"/><line x1="140" y1="81" x2="140" y2="91" stroke="#000"/><line x1="164" y1="81" x2="164" y2="91" stroke="#000"/>
+<text x="172" y="90" font-size="15" direction="ltr">0.03 m</text>
+<line x1="370" y1="100" x2="370" y2="500" stroke="#000"/><line x1="365" y1="100" x2="375" y2="100" stroke="#000"/><line x1="365" y1="500" x2="375" y2="500" stroke="#000"/>
+<text x="380" y="304.0" font-size="16" direction="ltr">h = 0.50 m</text>
+<line x1="140" y1="530" x2="340" y2="530" stroke="#000"/><line x1="140" y1="525" x2="140" y2="535" stroke="#000"/><line x1="340" y1="525" x2="340" y2="535" stroke="#000"/>
+<text x="240.0" y="556" text-anchor="middle" font-size="16" direction="ltr">b = 0.25 m</text>
+<text x="290" y="588" text-anchor="middle" font-size="15">الغطاء 0.03 m إلى الوجه الخارجي</text>
+<text x="290" y="608" text-anchor="middle" font-size="15">للكانة (القياس المعتمد)</text>
+<line x1="160" y1="634" x2="240" y2="634" stroke="#000" stroke-width="3"/><line x1="160" y1="628" x2="160" y2="640" stroke="#000"/><line x1="240" y1="628" x2="240" y2="640" stroke="#000"/>
+<text x="252" y="639" font-size="15" direction="ltr">0.10 m</text>
+<text x="290" y="668" text-anchor="middle" font-size="14" direction="ltr">1 m = 800 units</text>
+<text x="290" y="690" text-anchor="middle" font-size="14" fill="#444">الحديد الطولي والخطافات غير مرسومة.</text>
+</svg>
