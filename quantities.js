@@ -1,7 +1,10 @@
 // Schematic quantity helpers for the first learning track. Pure functions, no dependencies.
 // SCOPE: arithmetic on geometry the learner supplies. These are NOT detailing, bar-bending-schedule or design tools.
 // Units: lengths in metres (m) except bar diameter in millimetres (mm). Mass in kg, area in m2, volume in m3.
-// Rounding: results are rounded half away from zero to 4 decimals (mass: 3 decimals). Round only at display in real work.
+// Rounding: results are rounded half away from zero to 4 decimals. Bar mass per metre is rounded to 4 decimals FIRST, then rebarMass multiplies by the length and rounds to 3 decimals,
+//   so rebarMass can differ from the unrounded product by up to length x 0.00005 kg. Round only at display in real work.
+// UNIT WARNING: bar diameter is in MILLIMETRES (12 means 12 mm; 0.012 is read as 0.012 mm and gives a mass of 0). All other lengths are in METRES (6 means 6 m; 6000 is read as 6000 m).
+// SANITY: the functions only check that a value is a finite number above zero. They do not check that a value is plausible. Re-check units and sizes against the drawing before trusting a result.
 // Cover, hook allowance and lap lengths are INPUTS from the drawing notes or governing code clause; none is hard-coded.
 const STEEL_DENSITY = 7850; // kg/m3 ASSUMED illustrative density for steel (no source linked here); confirm against the project specification.
 
@@ -72,5 +75,11 @@ function beamFormworkArea(length, width, depth, count = 1) {
   return round((2 * pos('depth', depth) + pos('width', width)) * pos('length', length) * intCount('count', count), 4);
 }
 
-const api = { STEEL_DENSITY, rectConcreteVolume, circularColumnVolume, barMassPerMetre, rebarMass, stirrupCount, stirrupSchematicLength, beamFormworkArea };
+// Side-face form area of a rectangular prism (footing or column): four side faces, no top or bottom, no deduction where it touches
+// other concrete. A simplified counting convention for teaching; a real project's rule comes from the drawings, specification and contract.
+function prismSideFormArea(length, width, height, count = 1) {
+  return round(2 * (pos('length', length) + pos('width', width)) * pos('height', height) * intCount('count', count), 4);
+}
+
+const api = { STEEL_DENSITY, rectConcreteVolume, circularColumnVolume, barMassPerMetre, rebarMass, stirrupCount, stirrupSchematicLength, beamFormworkArea, prismSideFormArea };
 if (typeof module !== 'undefined') module.exports = api; else window.Quantities = api;
