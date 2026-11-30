@@ -1,0 +1,50 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>تصميم التقييم المستقل لوحدات الحصر (مسودة) | الأكاديمية السعودية للهندسة والإنشاءات</title>
+<style>
+:root{--navy:#10294a;--ink:#1d2733;--bg:#f6f7f9;--card:#fff;--line:#dde2e9;--accent:#c9731a;--muted:#5b6673}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:17px}
+header{background:var(--navy);color:#fff;padding:14px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header a.brand{color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem}
+header .en{font-size:.8rem;opacity:.75;direction:ltr}
+nav.top{display:flex;gap:6px;flex-wrap:wrap;margin-inline-start:auto}
+nav.top a{color:#dfe8f5;text-decoration:none;padding:4px 10px;border-radius:6px;font-size:.9rem}
+nav.top a:hover,nav.top a.on{background:rgba(255,255,255,.14);color:#fff}
+main{max-width:920px;margin:0 auto;padding:22px 16px 60px}
+.banner{background:#fff4e5;border:1px solid #f0c78a;color:#6b3e07;border-radius:10px;padding:10px 14px;font-size:.92rem;margin-bottom:18px}
+h1{color:var(--navy);font-size:1.7rem;line-height:1.5}h2{color:var(--navy);margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}h3{color:#27456f}
+.tw{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;background:var(--card);font-size:.93rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}th{background:#eaf0f8}
+table.rd td:nth-child(2){min-width:220px;overflow-wrap:anywhere}table.src td:nth-child(2){min-width:170px}table.src td:nth-child(4),table.src td:nth-child(5){min-width:230px;overflow-wrap:anywhere}
+code{background:#eef1f5;padding:1px 5px;border-radius:4px;direction:ltr;unicode-bidi:embed;font-size:.88em}
+pre{background:#14202e;color:#e8eef5;padding:14px;border-radius:10px;overflow-x:auto;font-size:.82rem;line-height:1.5;text-align:left}
+span.rv{background:#fff1c2;border-radius:4px;padding:0 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}bdi.lt{display:inline-block;direction:ltr;unicode-bidi:isolate;text-align:left;max-width:100%}pre code{background:none;color:inherit;padding:0}code.k{display:inline-block;max-width:100%;direction:ltr;unicode-bidi:isolate;text-align:left;white-space:normal;overflow-wrap:break-word}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:var(--accent)}.card b{color:var(--navy)}.card span{display:block;color:var(--muted);font-size:.85rem}
+.pn{display:flex;flex-direction:column;gap:8px;margin-top:28px;padding-top:14px;border-top:2px solid var(--line)}.pn a{display:block;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--navy)}.pn .tn{color:var(--muted);font-size:.85rem}#q{width:100%;padding:10px 12px;font-size:1rem;border:1px solid var(--line);border-radius:10px;margin:8px 0 4px}table.ins td:first-child{white-space:nowrap}table.ins td:nth-child(2){min-width:9em}table.ins td:nth-child(3){min-width:16em}@media (max-width:600px){table.ins,table.ins tbody,table.ins tr,table.ins td{display:block;width:100%}table.ins thead{display:none}table.ins tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:6px 4px;background:var(--card)}table.ins td{border:0;padding:3px 8px;min-width:0!important;white-space:normal!important}table.ins td:first-child{padding-bottom:0}table.ins td:nth-child(2){font-weight:700}}.badge{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:99px;background:#e9edf3;color:#334}
+.b-draft{background:#ffe9c9;color:#7a4300}.b-ok{background:#d9f2e0;color:#14532d}.b-un{background:#fde0e0;color:#7f1d1d}
+input{width:100%;font:inherit;padding:2px 4px;border:1px solid var(--line);border-radius:6px;direction:ltr}
+label.f{display:flex;flex-direction:column;gap:2px;min-width:9em;flex:1 1 9em}label.f span{font-size:.8rem;color:var(--muted);line-height:1.4}.fg{display:flex;flex-wrap:wrap;gap:10px}.out{margin-top:8px;font-weight:700;color:var(--navy)}.out.err{color:#9b1c1c}.warn{background:#fff4e5;border:1px solid #f0c78a;border-radius:10px;padding:10px 14px;font-size:.92rem;margin:10px 0}select{font:inherit;padding:3px;border:1px solid var(--line);border-radius:6px;max-width:100%}
+@media (max-width:600px){table.ft,table.ft tbody,table.ft tr,table.ft td{display:block;width:100%}table.ft thead{display:none}table.ft tr{padding:4px 2px}table.ft td{border:0;padding:3px 8px;min-width:0!important;white-space:normal!important}table.ft td::before{content:attr(data-l) ': ';font-weight:700;color:var(--muted)}}
+@media (max-width:600px){table[data-mc],table[data-mc] tbody,table[data-mc] tr,table[data-mc] td{display:block;width:100%}table[data-mc] thead{display:none}table[data-mc] tr{padding:6px 2px;border-bottom:1px solid var(--line)}table[data-mc] td{border:0;padding:3px 8px;min-width:0!important;white-space:normal!important;overflow-wrap:anywhere}table[data-mc] td::before{content:attr(data-l) ': ';font-weight:700;color:var(--muted)}}
+td.nw{white-space:nowrap}table td:nth-child(2){min-width:12em}footer{text-align:center;color:var(--muted);font-size:.82rem;padding:24px}
+@media (max-width:600px){.calc table,.calc tbody,.calc tr,.calc th,.calc td{display:block;width:100%}.calc th{border-bottom:0}label.f{flex:1 1 100%}body{font-size:16px}nav.top{margin-inline-start:0}}
+@media print{h2{break-after:avoid}main{max-width:none}table{table-layout:fixed;width:100%;font-size:.82rem}th,td{min-width:0!important;padding:5px 6px;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-x:visible}table.src th:first-child,table.src td:first-child{width:4.5em;white-space:nowrap}table.src tr{break-inside:avoid}}
+</style></head><body><header><a class="brand" href="index.html">الأكاديمية السعودية للهندسة والإنشاءات<div class="en">Saudi Engineering Academy</div></a>
+<nav class="top"><a href="lessons.html">الدروس</a><a href="docs.html">الوثائق</a><a href="sources.html">سجل المصادر</a><a href="calc.html">الحاسبة</a><a href="status.html">الحالة</a></nav></header><main>
+<div class="banner">مسودة تأسيسية قيد الإعداد. المحتوى لم يخضع بعد لمراجعة هندسية مستقلة، وليس اعتمادًا مهنيًا ولا ترخيصًا. لا تُستخدم أي قيمة هنا كمرجع تصميم أو تنفيذ.</div>
+<h1>تصميم التقييم المستقل لوحدات الحصر (مسودة)</h1>
+<ul><li>حالة الصفحة: <strong>مسودة تصميم.</strong> تصف كيف يمكن أن يجري تقييم مستقل لوحدات الحصر. لم يُنفَّذ أي تقييم ولم يُجرَّب على متعلم، ولا يوجد مقيّم معيّن بعد.</li><li>ما سيصدر عن هذا التقييم: تقدير داخلي للأكاديمية، ليس شهادة ولا اعتمادا مهنيا ولا ترخيصا.</li><li>كل المدخلات في الوحدات مخترعة لأغراض التعليم وغير صالحة للبناء.</li><li>تاريخ الإعداد: 27 نوفمبر 2026.</li></ul>
+<h2>لماذا نحتاج تقييما مستقلا</h2>
+<p>من كتب الوحدة وراجع حسابها لا يصلح أن يكون الحَكَم على أن المتعلم أتقنها. لذلك يلزم مقيّم لم يشارك في إنتاج المادة، وتجربة على متعلمين حقيقيين. الاثنان غير موجودين الآن.</p>
+<h2>ما الذي يُقاس في كل وحدة حصر</h2>
+<div class='tw'><table data-mc='1'><thead><tr><th>المهارة</th><th>شكل الدليل المطلوب من المتعلم</th></tr></thead><tbody><tr><td data-l='المهارة'>قراءة المدخلات</td><td data-l='شكل الدليل المطلوب من المتعلم'>يكتب المعطيات من المخطط المخترع بوحداتها دون إضافة معطى غير مذكور</td></tr><tr><td data-l='المهارة'>اختيار القاعدة</td><td data-l='شكل الدليل المطلوب من المتعلم'>يذكر قاعدة الحصر المعلنة في الوحدة ويطبقها كما هي</td></tr><tr><td data-l='المهارة'>الحساب بخطوات</td><td data-l='شكل الدليل المطلوب من المتعلم'>يظهر كل خطوة ووحدتها، ويؤجل التقريب إلى آخر الحساب</td></tr><tr><td data-l='المهارة'>التجميع</td><td data-l='شكل الدليل المطلوب من المتعلم'>يجمع البنود المتشابهة فقط، ويحافظ على فصل الأقطار والعناصر</td></tr><tr><td data-l='المهارة'>اكتشاف الخطأ</td><td data-l='شكل الدليل المطلوب من المتعلم'>يجد خطأ زُرع في جدول حصر مخترع ويشرح أثره</td></tr><tr><td data-l='المهارة'>التوثيق</td><td data-l='شكل الدليل المطلوب من المتعلم'>يسجل افتراضاته ويفرق بين المعطى والمفترض</td></tr></tbody></table></div>
+<h2>كيف يكون التقييم مستقلا</h2>
+<ol><li>يضع المقيّم أسئلته أو يعتمدها قبل أن يرى إجابات المتعلم.</li><li>يحل المقيّم الحل المرجعي بنفسه ولا ينقله من نص الوحدة.</li><li>يُحفظ الحل المرجعي بعيدا عن المتعلم حتى انتهاء التسليم.</li><li>يُسجَّل لكل متعلم ما أصاب فيه وما أخطأ، لا درجة واحدة فقط.</li><li>يُكتب سبب كل خطأ: قراءة معطى، أو قاعدة، أو حساب، أو تقريب.</li></ol>
+<h2>معيار النجاح والتسامح</h2>
+<ul><li><strong>قبل تصحيح أي متعلم</strong>، في التجربة التجريبية وفي أي تقييم محتسب، يثبّت المقيّم المؤهل كتابةً التسامح المقبول لكل سؤال حسابي (إن كان له تسامح) وقاعدة نجاح مبدئية. قد يقر المقيّم ما اقترحه مؤلفو الوحدات أو يستبدله. اقتراحات المؤلفين الحالية، ومنها تسامحات الوحدات وقواعد النجاح فيها، قيم تعليمية مبدئية غير مجرَّبة وغير معتمدة.</li><li>لا تذكر هذه الصفحة نسبة نجاح ولا تسامحا جديدا.</li><li>لا يُغيَّر المعيار ولا التسامح بعد رؤية إجابات مصحَّحة في التقييم نفسه، ولا تُعاد كتابة نتيجة مسجلة لمتعلم.</li><li>التجربة التجريبية الأولى للمعايرة <strong>غير محتسبة</strong> على المتعلمين، ولا تُعلن نتيجتها لأحد على أنها نتيجة تقييم لمتعلم. تُسجَّل ملاحظاتها، ويُعدَّل المعيار بعدها <strong>للأفواج التالية فقط</strong>، مع تسجيل التعديل وسببه.</li></ul>
+<h2>تجربة المتعلمين</h2>
+<ul><li>مقترحة وغير منفذة: ثلاثة إلى خمسة متعلمين على الأقل من الفئة المستهدفة، لوحدة واحدة أولا، بموافقتهم.</li><li>يُسجَّل الزمن والأسئلة التي سألوها والأخطاء، ثم تعدَّل الوحدة بناء عليها.</li><li>لا يتم أي تواصل مع متعلمين دون قرار صاحب المشروع.</li></ul>
+<h2>حدود هذه الصفحة</h2>
+<ul><li>لا تقول إن أي وحدة اجتازت تقييما.</li><li>لا تقدر مدة تعلم ولا احتمال نجاح.</li><li>لا تغني عن مراجعة هندسية مرخصة للمحتوى.</li><li>التسعير والتشطيبات والمستويات من 4 إلى 6 <strong>لم تُطوَّر بعد</strong>.</li></ul></main><footer>Saudi Engineering Academy &middot; Draft</footer></body></html>
